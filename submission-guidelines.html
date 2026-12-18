@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en" xmlns="http://www.w3.org/1999/html">
 
@@ -9,10 +10,11 @@
         function gtag() {
             dataLayer.push(arguments);
         }
-        gtag('js', new Date());
 
+        gtag('js', new Date());
         gtag('config', 'UA-115776710-1');
     </script>
+
     <script language="javascript">
         let slideIndex = 1;
         showSlides(slideIndex);
@@ -29,199 +31,953 @@
             let i;
             let slides = document.getElementsByClassName("mySlides");
             let dots = document.getElementsByClassName("dot");
+
             if (n > slides.length) { slideIndex = 1 }
             if (n < 1) { slideIndex = slides.length }
+
             for (i = 0; i < slides.length; i++) {
                 slides[i].style.display = "none";
             }
+
             for (i = 0; i < dots.length; i++) {
                 dots[i].className = dots[i].className.replace(" active", "");
             }
+
             slides[slideIndex - 1].style.display = "block";
             dots[slideIndex - 1].className += " active";
         }
     </script>
+
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+
     <link rel="canonical" href="https://vldb.org/2028/submission-guidelines" />
+
     <style>
         body {
             visibility: hidden
         }
     </style>
 
-    <link rel="icon" type="image/png" href="https://vldb.org/2027/assets/img/favicon.webp">
+    <link rel="icon" type="image/png"
+          href="https://vldb.org/2027/assets/img/favicon.webp">
+
     <title>VLDB 2028 | Submission Guidelines</title>
-    <title>The VLDB 2028 conference, will take place in Marrakech, Morocco, from Aug 28th to Sep 1st, 2028, and will
-        feature research talks, tutorials, demonstrations, and workshops.
-        It will cover issues in data management, database and information systems research.
-        VLDB is a premier annual international forum for data management and database researchers, vendors,
-        practitioners, application developers, and users.
+
+    <title>
+        The VLDB 2028 conference will take place in Marrakech, Morocco,
+        from Aug 28th to Sep 1st, 2028, and will feature research talks,
+        tutorials, demonstrations, and workshops.
+        It will cover issues in data management, database and information
+        systems research.
+        VLDB is a premier annual international forum for data management
+        and database researchers, vendors, practitioners, application
+        developers, and users.
     </title>
 </head>
 
 <body>
+
     <header>
-        <div class="small-menu"><a class="hamburger"></a></div>
+
+        <div class="small-menu">
+            <a class="hamburger"></a>
+        </div>
+
         <div class="small-header">
             <figure class="logo">
                 <a href=".">
-                    <img src="assets/img/logo-vldb2028.png" alt="VLDB 2028 -- Marrakech, Morocco"></a>
+                    <img src="assets/img/logo-vldb2028.png"
+                         alt="VLDB 2028 -- Marrakech, Morocco">
+                </a>
             </figure>
         </div>
+
         <nav itemscope itemtype="http://schema.org/SiteNavigationElement">
+
             <figure class="logo">
-                <img src="assets/img/logo-vldb2028.png" alt="VLDB 2028 -- Marrakech, Morocco">
-                <img src="assets/img/logo-vldb2028.png" alt="VLDB 2028 -- Marrakech, Morocco">
+                <img src="assets/img/logo-vldb2028.png"
+                     alt="VLDB 2028 -- Marrakech, Morocco">
+
+                <img src="assets/img/logo-vldb2028.png"
+                     alt="VLDB 2028 -- Marrakech, Morocco">
             </figure>
 
             <div>
                 General Information
-                <div class="menu">
 
+                <div class="menu">
 
                     <a href="." itemprop="url">
                         <span itemprop="name">Conference Overview</span>
                     </a>
 
-
-
                     <a href="officers.html" itemprop="url">
                         <span itemprop="name">Conference Officers</span>
                     </a>
 
-
-
                     <a href="shadow-pc.html" itemprop="url">
                         <span itemprop="name">Shadow PC</span>
                     </a>
-
 
                 </div>
             </div>
 
             <div>
                 Conference Program
-                <div class="menu">
 
+                <div class="menu">
                 </div>
             </div>
 
             <div>
                 Call for Contributions
-                <div class="menu">
 
+                <div class="menu">
 
                     <a href="call-for-research-track.html" itemprop="url">
                         <span itemprop="name">Research Track</span>
                     </a>
-
 
                 </div>
             </div>
 
             <div>
                 Dates &amp; Guidelines
-                <div class="menu">
 
+                <div class="menu">
 
                     <a href="important-dates.html" itemprop="url">
                         <span itemprop="name">Important Dates</span>
                     </a>
 
-
-
                     <hr />
-
-
 
                     <a href="formatting-guidelines.html" itemprop="url">
                         <span itemprop="name">Formatting Guidelines</span>
                     </a>
 
-
-
                     <a href="submission-guidelines.html" itemprop="url">
                         <span itemprop="name">Submission Guidelines</span>
                     </a>
-
 
                 </div>
             </div>
 
             <div>
                 Sponsorship
-                <div class="menu">
 
+                <div class="menu">
 
                     <a href="sponsorship.html" itemprop="url">
                         <span itemprop="name">Opportunities</span>
                     </a>
-
 
                 </div>
             </div>
 
             <div>
                 Participant Information
-                <div class="menu">
 
+                <div class="menu">
                 </div>
             </div>
 
         </nav>
+
         <section class="carousel small"
-            data-images='[{"i":"img/morocco/morocco_rabat_hassan_tower.webp","t":"Morocco"},{"i":"img/morocco/morocco_kasbah.webp","t":"Morocco"},{"i":"img/morocco/morocco_arches.webp","t":"Morocco"}]'>
-            <span>54<sup>th</sup> International Conference on Very Large Data Bases</span>
-            <span>Marrakech, Morocco &mdash; Aug 28th - Sep 1st, 2028</span>
+            data-images='[
+                {"i":"img/morocco/morocco_rabat_hassan_tower.webp","t":"Morocco"},
+                {"i":"img/morocco/morocco_kasbah.webp","t":"Morocco"},
+                {"i":"img/morocco/morocco_arches.webp","t":"Morocco"}
+            ]'>
+
+            <span>
+                54<sup>th</sup> International Conference on Very Large Data Bases
+            </span>
+
+            <span>
+                Marrakech, Morocco &mdash; Aug 28th - Sep 1st, 2028
+            </span>
+
         </section>
+
     </header>
 
+
     <main class="body">
-        <section class="under-construction">
+
+        <section class="submission-guidelines">
+
             <h1>VLDB 2028: Submission Guidelines</h1>
-            <p>This page is under construction. Information for VLDB 2028 will be available soon.</p>
+
+            <h2>PVLDB Volume 21 — Submission Guidelines</h2>
+
+
+            <!-- NEW SUBMISSION CYCLES -->
+
+            <h3>
+                NEW: 6 Submission Cycles per Year with Possible Early Decision
+                (Effective April 2027)
+            </h3>
+
+            <p>
+                To ensure high-quality reviews, there will be only 6 submission
+                cycles for PVLDB v21, with the first being in April 2027.
+                Given the increase in submissions over the last years,
+                the reviewing process has become more complex (from
+                pre-screening and assigning the right reviewers to each
+                paper to ensuring a thorough discussion and decision process).
+                A longer submission cycle will allow the reviewing team
+                to dedicate appropriate time to each step in the decision process.
+            </p>
+
+            <p>
+                Note also that we will be experimenting with the option of
+                an early decision on individual papers – in which case a paper
+                might only receive two reviews before a Reject decision.
+            </p>
+
+
+            <!-- YEARLY SUBMISSION CAP -->
+
+            <h3>Yearly Submission Cap for PVLDB v21</h3>
+
+            <p>
+                PVLDB volume 21 will have a <strong>yearly submission cap of
+                10 papers</strong> per author in addition to a cap of
+                <strong>4 papers per submission cycle</strong>.
+                The objective of this cap is to ensure high-quality reviews
+                and encourage submitting only high-quality papers that are
+                ready for prime time. This yearly cap is not a rolling cap
+                across volumes but only affects the research track of
+                PVLDB v21. Intentional violations of these caps will result
+                in more severe penalties than mere rejection.
+            </p>
+
+            <p>
+                <strong>
+                    You can check the status of your individual submission
+                    counter at any time by logging in to CMT using your
+                    author account. All submissions that are not marked
+                    as Withdrawn count toward your yearly submission cap.
+                </strong>
+            </p>
+
+
+            <!-- EA&B ARTIFACTS -->
+
+            <h3>EA&amp;B Artifacts and Reproducibility</h3>
+
+            <p>
+                <strong>
+                    EA&amp;B papers are required to make available all
+                    experimental data and related software as well as
+                    submit their experiments for reproducibility evaluation
+                    by the PVLDB Reproducibility Committee. Already the
+                    initial submission must include a link to the full
+                    reproducibility package of all experiments, data,
+                    and artifacts with meaningful instructions on how
+                    to run the experiments.
+                </strong>
+            </p>
+
+
+            <!-- GENERAL INFORMATION -->
+
+            <h2>General Information</h2>
+
+            <p>
+                Papers are to be formatted according to the conference's
+                camera-ready format, as embodied in the document templates.
+                There are four categories of papers in the research track,
+                as described under
+                <a href="call-for-research-track.html">Call for Contributions</a>:
+            </p>
+
+            <ul>
+                <li>
+                    <strong>Regular Research Papers</strong>
+                    (up to <strong>12 pages</strong> excluding references)
+                </li>
+
+                <li>
+                    <strong>Experiment, Analysis &amp; Benchmark Papers</strong>
+                    (up to <strong>12 pages</strong> excluding references)
+                </li>
+
+                <li>
+                    <strong>Scalable Data Science Papers</strong>
+                    (up to <strong>8 pages</strong> excluding references)
+                </li>
+
+                <li>
+                    <strong>Vision Papers</strong>
+                    (up to <strong>6 pages</strong> excluding references)
+                </li>
+            </ul>
+
+            <p>
+                All content, <strong>including any appendices and
+                acknowledgements</strong> but excluding the references,
+                must fit on the given number of pages.
+                See <a href="formatting-guidelines.html">Formatting Guidelines</a>
+                for details. Only the reference section can extend a paper
+                beyond the page limit, and there is no limit on the number
+                of pages used for them.
+            </p>
+
+            <p>
+                The conference management tool for the submission of abstracts,
+                papers, and supplemental material will be accessible at:
+            </p>
+
+            <p>
+                <a href="https://cmt3.research.microsoft.com/PVLDBv21_2028/"
+                   target="_blank">
+                    https://cmt3.research.microsoft.com/PVLDBv21_2028/
+                </a>
+            </p>
+
+            <p>
+                For Experiment, Analysis &amp; Benchmark Papers, Vision Papers,
+                and Scalable Data Science Papers, you need to append the
+                category tag as a suffix to the title of the paper such as
+                "Data Management in the Year 3000 [Vision]";
+                "Comparing Spatial Database Systems
+                [Experiment, Analysis &amp; Benchmark]";
+                "Data Cleaning in the Wild [Scalable Data Science]".
+                <strong>
+                    This must be done both in the paper file and in the
+                    CMT submission title.
+                </strong>
+                The suffix will not be part of the camera-ready copy
+                if the paper is accepted.
+            </p>
+
+            <p>
+                VLDB is a single-blind conference. Therefore,
+                <strong>
+                    authors MUST include their names and affiliations
+                    on the first page of the manuscript.
+                </strong>
+            </p>
+
+
+            <!-- SUBMISSION PROCESS -->
+
+            <h2>Submission Process and Deadlines</h2>
+
+            <p>
+                PVLDB uses a review process designed to promote timely
+                submission, review, and revision of scholarly results.
+                The process will be carried out over 6 submission deadlines
+                during the year preceding the VLDB Conference.
+                The basic cycle will operate as follows:
+            </p>
+
+            <ul>
+
+                <li>
+                    <strong>Submission Deadlines:</strong>
+                    A rolling deadline occurs on the
+                    <strong>
+                        1st of April, June, August, October, December 2027
+                        and February 2028
+                    </strong>,
+                    5:00 PM Pacific Time (Daylight Savings observed according
+                    to the US calendar). These deadlines are strict and
+                    no extensions will be granted.
+                </li>
+
+                <li>
+                    The first monthly submission deadline for PVLDB
+                    Volume 21 is April 1, 2026. The final deadline is
+                    February 1, 2028. For each submission cycle, the CMT site
+                    will be open for submissions from the 20th of the previous
+                    month. For example, the submissions for the April 2027
+                    cycle will be accepted from March 20, 2027 onwards.
+                </li>
+
+                <li>
+                    <strong>Notifications for Initial Submissions:</strong>
+                    Initial reviews will usually be available 2.5 months
+                    after the submission deadline, and they will include
+                    notice of acceptance, rejection, or revision requests.
+                    Note that papers can get early reject notifications.
+                    For revision requests, the reviews will be specific
+                    with regard to the expectations from the revision,
+                    and only one revision is permitted.
+                </li>
+
+                <li>
+                    <strong>Revision Submission Deadlines:</strong>
+                    Authors may take <strong>up to 2.5 months</strong>
+                    to produce a revised submission, and submit it via CMT
+                    to the appropriate revision track (by the
+                    <strong>1st of each month</strong> for the next 3 months
+                    after the revision notification date (i.e., within
+                    0.5 months, 1.5 months, or 2.5 months after the revision
+                    notification).
+
+                    The last three revision deadlines will be
+                    May 1, June 1, and July 1, 2027.
+
+                    Note that June 1 is the final revision deadline
+                    for consideration to present at VLDB 2028;
+                    submissions received after this deadline will
+                    roll over to VLDB 2029.
+                </li>
+
+                <li>
+                    <strong>Notifications for Revisions:</strong>
+                    The final reviews of revised papers will usually
+                    be available 6 weeks after the revision submission.
+                </li>
+
+                <li>
+                    <strong>Camera-Ready Copies:</strong>
+                    Proceedings chairs will contact the authors by the
+                    5th of the month following the acceptance notification
+                    with instructions for camera-ready copies.
+                </li>
+
+            </ul>
+
+            <p>
+                While all attempts will be made to adhere to the schedule
+                mentioned above, authors are advised that reviewing
+                turnaround times may be subject to fluctuations.
+            </p>
+
+
+            <!-- SUBMISSION CAPS -->
+
+            <h2>Monthly and Yearly Submissions Caps</h2>
+
+            <p>
+                Submissions to the research track (independent from the
+                paper categories) are subject to monthly and yearly
+                submission caps:
+            </p>
+
+            <ul>
+                <li>
+                    A <strong>monthly submission cap of 4 papers per author</strong>
+                </li>
+
+                <li>
+                    A <strong>yearly cap of 10 papers</strong> for the entirety
+                    of PVLDB volume 21.
+                </li>
+            </ul>
+
+            <p>
+                PVLDB has experienced sharp submission surges, which created
+                imbalances in the review process and risked lowering the
+                quality of evaluation. To safeguard review and paper quality,
+                we need mechanisms that smooth submission fluctuations and
+                prevent overload, while still maintaining substantial
+                submission opportunities for authors.
+            </p>
+
+            <p>
+                To facilitate enforcement of these caps, we require every
+                author to use a single CMT account for all roles
+                (author, reviewer, etc.), to use Latin characters for names
+                and affiliations, and to link all of their existing external
+                author profiles (DBLP, ORCID, Google Scholar, and Semantic
+                Scholar) in CMT. Authors who have none of these profiles
+                must create an ORCID iD and link it.
+            </p>
+
+
+            <h3>How will the cap be enforced?</h3>
+
+            <ul>
+                <li>
+                    For any paper with <strong>ID = k</strong>, if one of
+                    its authors already has <strong>four other submissions
+                    with ID &lt; k in the same month</strong>, then the
+                    paper will be <strong>desk rejected</strong>.
+                </li>
+
+                <li>
+                    <strong>Revision submissions are not counted</strong>
+                    toward this limit.
+                </li>
+
+                <li>
+                    Cap-based filtering is applied <strong>before other
+                    checks</strong> (e.g., conflict of interest, scope,
+                    formatting).
+                </li>
+
+                <li>
+                    A paper that passes the cap filter may be subject
+                    to desk rejection for other reasons.
+                </li>
+            </ul>
+
+
+            <!-- SCOPE POLICY -->
+
+            <h2>PVLDB Scope Policy</h2>
+
+            <p>
+                The PVLDB Scope Policy specifies the criteria used to
+                determine whether a submission falls within PVLDB’s scope.
+                Scope is assessed solely on the content of the submitted
+                manuscript. In particular, PVLDB evaluates scope based on:
+            </p>
+
+            <ol>
+
+                <li>
+                    <strong>Core Data Management Focus:</strong>
+                    Whether the paper addresses data management challenges
+                    (e.g., query languages, scalability, efficiency, storage,
+                    lifecycle, queryability) and presents contributions
+                    that advance these challenges.
+                </li>
+
+                <li>
+                    <strong>Connection to the Database Research Literature:</strong>
+                    Whether the paper builds upon or engages with relevant
+                    prior work published in data management venues.
+                    Submissions that do not reference or connect to the DB
+                    literature in a non-superficial manner cannot be
+                    reviewed by the PVLDB Board.
+                </li>
+
+                <li>
+                    <strong>Evaluation in Data Management Contexts:</strong>
+                    Whether the experimental evaluation is grounded in
+                    motivating data management applications and demonstrates
+                    that the proposed techniques advance data management.
+                </li>
+
+            </ol>
+
+            <p>
+                PVLDB recognizes that adjacent areas (including hardware
+                systems, ML/AI, theory, security, knowledge representation,
+                and others) can be highly relevant to data management.
+                <strong>
+                    Scope is not determined by keywords, topic labels,
+                    or the existence of prior PVLDB papers on related subjects,
+                </strong>
+                it is determined by applying the above criteria to the
+                submitted manuscript itself.
+            </p>
+
+            <p>
+                Authors submitting work outside traditional data management
+                topics are strongly encouraged to complete the
+                Self-Assessment of Relevance (SAR) section in the submission
+                form. Authors should explicitly highlight:
+                (i) the key data management challenges addressed in the paper
+                and (ii) the principled ideas and contributions to data
+                management. It is particularly helpful to reference specific
+                sections of the paper where these contributions appear.
+            </p>
+
+            <p>
+                Note that this year, the PC-Chairs will be supported by
+                a special team to determine whether a paper is out-of-scope.
+            </p>
+
+
+            <!-- CONFLICT AND AUTHORSHIP -->
+
+            <h2>Conflict and Authorship</h2>
+
+            <p>
+                To minimize biases in the evaluation process, we use CMT's
+                conflict management system, through which authors should
+                flag conflicts with members of the Editorial Board.
+            </p>
+
+            <p>
+                <strong>Conflict Declaration on CMT:</strong>
+                Each author is responsible for entering their own domain
+                and individual PC conflicts on CMT.
+                <strong>All authors of a paper</strong> (listed in the pdf)
+                <strong>must register themselves</strong> in CMT and declare
+                their <strong>individual domain and PC conflicts at the
+                time of submission.</strong>
+
+                It is the <strong>full responsibility of all authors</strong>
+                of a paper to identify and declare all CoIs with members
+                of the Editorial Board (Reviewers, Associate Editors,
+                and Editors in Chief) <strong>prior to the submission
+                deadline.</strong>
+
+                Conflicts of interest will also be checked using an
+                automated CoI detection tool. Submissions with undeclared
+                conflicts or spurious conflicts will be desk-rejected.
+            </p>
+
+            <p>
+                After a paper is accepted, the set of authors cannot
+                be changed.
+            </p>
+
+            <p>
+                You can mark your domain and individual PC conflicts
+                by clicking on your name (upper right-hand side on CMT)
+                and selecting "Personal Conflicts". An author's declared
+                conflicts will be automatically applied to all of
+                their submissions.
+            </p>
+
+            <p>
+                X and Y have a conflict of interest (CoI) if any of
+                the following applies:
+            </p>
+
+            <ul>
+
+                <li>
+                    X and Y have worked in the <strong>same university
+                    or company</strong> in the <strong>past 5 years</strong>,
+                    or will be doing so in the <strong>next 6 months</strong>
+                    on account of an accepted job offer. Different campuses
+                    within the same university system do not count as the
+                    same university for this purpose (e.g., UC Berkeley
+                    does not have a conflict with UC Santa Barbara).
+                </li>
+
+                <li>
+                    X has been a <strong>collaborator within the past
+                    5 years</strong>, as evidenced in a joint publication,
+                    joint research project, or co-organizing events
+                    (e.g., co-chairs of conferences), or are collaborating
+                    now (including co-authorship on papers not resulted
+                    in final publication yet).
+                </li>
+
+                <li>
+                    X is the <strong>PhD thesis advisor</strong> of Y
+                    or vice versa, irrespective of how long ago this was.
+                </li>
+
+                <li>
+                    X is a <strong>relative or close personal</strong>
+                    friend of Y.
+                </li>
+
+            </ul>
+
+
+            <!-- DESK REJECT -->
+
+            <h2>Desk Reject Processing</h2>
+
+            <p>
+                Please note that a submission may meet the criteria for
+                more than one desk rejection category (for example,
+                having incomplete or missing conflict of interest
+                declarations or being out of scope and).
+                However, the desk rejection notification will state only
+                one of the applicable reasons.
+
+                Desk rejections due to incomplete abstract, unattested COIs,
+                violated formatting, and exceeded caps do not fall under
+                the 12-month embargo.
+            </p>
+
+
+            <!-- REVIEW BOARD -->
+
+            <h2>Contributing to the Review Board</h2>
+
+            <p>
+                To ensure that all papers receive high-quality reviews,
+                authors of submitted papers may be asked to assist in
+                the reviewing process.
+            </p>
+
+            <p>
+                <strong>
+                    More specifically we will use auto-nomination:
+                    an author submitting more than 2 papers to PVLDB 21
+                    will automatically be considered as potential reviewer.
+                    When necessary, the EiCs may draw from the pool of
+                    these auto-nominated authors to join the review board
+                    as a Light Load Reviewer, who may be requested to
+                    review (at most) 2 papers each month, up to 3 papers
+                    for each submitted paper in total.
+                </strong>
+            </p>
+
+            <p>
+                Auto-nominated authors are expected to provide high-quality
+                reviews within the standard reviewing deadlines and
+                actively participate in the discussion and decision
+                process of the assigned papers.
+
+                If they fail to do so, their submissions currently under
+                review might be auto-rejected, or their submission caps
+                as well as those of all their co-authors might be reduced
+                accordingly.
+
+                Further violations or serious breaches of reviewing
+                obligations may result in additional penalties,
+                at the discretion of the EiCs.
+            </p>
+
+
+            <!-- TRANSPARENCY AND REPRODUCIBILITY -->
+
+            <h2>Transparency and Reproducibility</h2>
+
+            <p>
+                Authors <strong>must submit supplemental material</strong>,
+                such as code, data, and other implementation artifacts
+                used to produce the results reported in the paper.
+                Reviewers and meta reviewers will have access to the
+                supplemental material and consider it in their
+                <strong>evaluation of the submission</strong>.
+
+                As part of the meta reviews for accepted submissions,
+                Associate Editors will use a standard rubric to assess
+                the availability of supplemental materials, ensuring
+                their openness and permanence, as well as the readability
+                of instructions for the reuse of the artifacts by other
+                members of the community.
+            </p>
+
+            <p>
+                Authors should place the supplemental material in a
+                <strong>publicly accessible archival repository</strong>
+                and provide a URL during the submission process.
+
+                Please use standard openly accessible file sharing services
+                with well-understood privacy policies and permanence
+                guarantees, e.g., a public GitHub repository.
+
+                Personal web pages are not acceptable for this purpose.
+                URLs that raise doubt about security and anonymity of access
+                will cause delays in paper evaluation and might jeopardize
+                acceptance.
+            </p>
+
+            <p>
+                If authors are not submitting the supplemental material,
+                they must explain why.
+
+                We understand that there may be compelling reasons;
+                for example, data/code may contain copyrighted contents,
+                artifacts may be a commercialization candidate,
+                or availability may simply not be applicable
+                (e.g., for a vision paper containing no experiments).
+
+                However, we expect such reasons to be exceptions.
+                If justified, the paper will be excused from the
+                availability requirement and will not be penalized
+                for the absence of supplemental material.
+
+                Note that reasons such as "we ran out of time" and
+                "too much work to prepare our code" would not be
+                acceptable excuses.
+            </p>
+
+            <p>
+                All accepted papers that provide supplementary materials
+                meeting the availability requirement will be awarded
+                an official ACM badge:
+
+                <a href="https://www.acm.org/publications/policies/artifact-review-and-badging-current"
+                   target="_blank">
+                    ACM Artifact Review and Badging
+                </a>
+            </p>
+
+            <p>
+                Additionally, we strongly encourage the authors to
+                participate in the
+                <a href="https://vldb.org/pvldb/reproducibility"
+                   target="_blank">
+                    PVLDB Reproducibility Evaluation
+                </a>
+                and compete for the Best Reproducible Paper Award.
+            </p>
+
+            <p>
+                Note that <strong>Experiment, Analysis &amp; Benchmark
+                (EA&amp;B) papers</strong> (see
+                <a href="call-for-research-track.html">
+                    Call for Contributions
+                </a>
+                for details) are <strong>required to make available all
+                experimental data and related software (there are no
+                excuses)</strong>; and submit their experiments for
+                reproducibility evaluation by the PVLDB Reproducibility
+                Committee.
+            </p>
+
+
+            <!-- RESUBMISSION AND ORIGINALITY -->
+
+            <h2>Resubmission, Originality and, Duplicate Submissions</h2>
+
+            <p>
+                Authors are <strong>not allowed to resubmit work that
+                was previously rejected</strong> from the research tracks
+                of PVLDB, <strong>within one year</strong> of the original
+                submission date.
+
+                A paper withdrawn by the authors after a revision decision
+                will be considered as rejected and the 12-month resubmission
+                embargo applies to such papers as well.
+
+                A submission rejected from the research track may not
+                be resubmitted within 12 months to the PVLDB research track.
+            </p>
+
+            <p>
+                Note that the resubmission embargo does not apply for
+                papers submitted to different tracks, e.g., Industrial
+                and Demonstrations.
+            </p>
+
+            <p>
+                A paper submitted to PVLDB must present original work
+                not described in any prior publication that is more than
+                4 double-column VLDB-style pages in length.
+
+                A prior publication is a paper that has been accepted
+                for presentation at a refereed conference or workshop
+                with proceedings; or an article that has been accepted
+                for publication in a refereed journal.
+
+                If a PVLDB submission has <strong>overlap with a prior
+                publication, the submission must cite the prior
+                publication</strong>, along with all other relevant
+                published work, even if this prior publication is at
+                or below the 4-page length threshold.
+            </p>
+
+            <p>
+                A paper submitted to PVLDB <strong>cannot be under
+                review</strong> for any other publishing forum or
+                presentation venue, including conferences, workshops,
+                and journals, during the time it is being considered
+                for PVLDB.
+
+                After you submit a paper to PVLDB, you must await the
+                response from PVLDB and only resubmit elsewhere if
+                your paper is rejected, or withdrawn at your request,
+                from PVLDB.
+            </p>
+
+
+            <!-- SELF-DECLARATION -->
+
+            <h2>Self-Declaration of Related Submissions</h2>
+
+            <p>
+                To ensure transparent and fair evaluation, PVLDB requires
+                authors to <strong>self-declare all related submissions
+                that are concurrently under review by the same authors</strong>,
+                since such submissions can potentially affect the
+                assessment of how novel/incremental the current
+                submission's contributions are relative to them.
+
+                While the existing PVLDB policy covers previously published
+                work through the related-work section, the new policy
+                extends this requirement to <strong>include all relevant
+                papers that are not yet properly published</strong>,
+                e.g., currently submitted to PVLDB or any other venue,
+                going through the publication process, etc.
+
+                Such works <strong>must be explicitly cited</strong>,
+                marked as "under submission" in the list of references
+                and report during submission to enable the Review Board
+                to assess the manuscript's incremental contribution
+                under the assumption that the earlier submission
+                will be accepted.
+
+                Failure to disclose related concurrent submissions,
+                if discovered during the review process, will be treated
+                as a breach of policy.
+            </p>
+
+            <p>
+                More details on publication policies can be found at:
+                <a href="https://vldb.org/pvldb/general-information/publication-policies"
+                   target="_blank">
+                    PVLDB Publication Policies
+                </a>
+            </p>
+
         </section>
 
-        <div class="spinner"></div>
     </main>
 
+
     <footer>
-        <div>54<sup>th</sup> International Conference on Very Large Data Bases<br />Marrakech, Morocco &mdash; Aug 28th - Sep 1st, 2028</div>
+        <div>
+            54<sup>th</sup> International Conference on Very Large Data Bases
+            <br />
+            Marrakech, Morocco &mdash; Aug 28th - Sep 1st, 2028
+        </div>
     </footer>
 
-    <link rel="stylesheet" href="https://vldb.org/2027/assets/merged.css">
-    <link rel="stylesheet" href="css/vldb2028.css">
-    <script async src="https://vldb.org/2027/assets/merged.js"></script>
 
-    <script async src="https://platform.twitter.com/widgets.js"></script>
+    <link rel="stylesheet"
+          href="https://vldb.org/2027/assets/merged.css">
+
+    <link rel="stylesheet"
+          href="css/vldb2028.css">
+
+    <script async
+            src="https://vldb.org/2027/assets/merged.js"></script>
+
+    <script async
+            src="https://platform.twitter.com/widgets.js"></script>
+
+
     <script>
         (function () {
             var last = 0,
                 docBody = document.body,
                 header = document.querySelector('body>header'),
                 nav = header && header.querySelector('nav'),
-                requestAnimationFrame = window.requestAnimationFrame || function (callback, element) {
-                    var now = Date.now(),
-                        next = Math.max(0, 16 - (now - last)),
-                        id = window.setTimeout(function () {
-                            callback(now + next);
-                        }, next);
-                    last = now + next;
-                    return id;
-                },
-                cancelAnimationFrame = window.cancelAnimationFrame || function (id) {
-                    clearTimeout(id);
-                },
+
+                requestAnimationFrame = window.requestAnimationFrame ||
+                    function (callback, element) {
+                        var now = Date.now(),
+                            next = Math.max(0, 16 - (now - last)),
+                            id = window.setTimeout(function () {
+                                callback(now + next);
+                            }, next);
+
+                        last = now + next;
+                        return id;
+                    },
+
+                cancelAnimationFrame = window.cancelAnimationFrame ||
+                    function (id) {
+                        clearTimeout(id);
+                    },
+
                 update = function () {
                     if (!nav) return;
 
                     var isStatic = docBody.classList.contains('static');
+
                     if (header.getBoundingClientRect().bottom > 70) {
-                        if (isStatic) docBody.classList.remove('static');
-                    } else if (!isStatic) docBody.classList.add('static');
+                        if (isStatic) {
+                            docBody.classList.remove('static');
+                        }
+                    } else if (!isStatic) {
+                        docBody.classList.add('static');
+                    }
                 },
+
                 lid;
 
             window.addEventListener('scroll', function (e) {
@@ -230,8 +986,9 @@
             });
 
             update();
+
         }());
     </script>
-</body>
 
+</body>
 </html>

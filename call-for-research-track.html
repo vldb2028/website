@@ -1,236 +1,405 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
-    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-115776710-1"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-
-        function gtag() {
-            dataLayer.push(arguments);
-        }
-        gtag('js', new Date());
-
-        gtag('config', 'UA-115776710-1');
-    </script>
-    <script language="javascript">
-        let slideIndex = 1;
-        showSlides(slideIndex);
-
-        function plusSlides(n) {
-            showSlides(slideIndex += n);
-        }
-
-        function currentSlide(n) {
-            showSlides(slideIndex = n);
-        }
-
-        function showSlides(n) {
-            let i;
-            let slides = document.getElementsByClassName("mySlides");
-            let dots = document.getElementsByClassName("dot");
-            if (n > slides.length) { slideIndex = 1 }
-            if (n < 1) { slideIndex = slides.length }
-            for (i = 0; i < slides.length; i++) {
-                slides[i].style.display = "none";
-            }
-            for (i = 0; i < dots.length; i++) {
-                dots[i].className = dots[i].className.replace(" active", "");
-            }
-            slides[slideIndex - 1].style.display = "block";
-            dots[slideIndex - 1].className += " active";
-        }
-    </script>
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+
     <link rel="canonical" href="https://vldb.org/2028/call-for-research-track" />
-    <style>
-        body {
-            visibility: hidden
-        }
-    </style>
-
     <link rel="icon" type="image/png" href="https://vldb.org/2027/assets/img/favicon.webp">
+
     <title>VLDB 2028 | Call for Contributions - Research Track</title>
-    <title>The VLDB 2028 conference, will take place in Marrakech, Morocco, from Aug 28th to Sep 1st, 2028, and will
-        feature research talks, tutorials, demonstrations, and workshops.
-        It will cover issues in data management, database and information systems research.
-        VLDB is a premier annual international forum for data management and database researchers, vendors,
-        practitioners, application developers, and users.
-    </title>
-</head>
 
-<body>
-    <header>
-        <div class="small-menu"><a class="hamburger"></a></div>
-        <div class="small-header">
-        <figure class="logo">
-            <a href=".">
-                <img src="assets/img/logo-vldb2028.png" alt="VLDB 2028 -- Marrakech, Morocco"></a>
-        </figure>
-    </div>
-        <nav itemscope itemtype="http://schema.org/SiteNavigationElement">
-            <figure class="logo">
-                <img src="assets/img/logo-vldb2028.png" alt="VLDB 2028 -- Marrakech, Morocco">
-                <img src="assets/img/logo-vldb2028.png" alt="VLDB 2028 -- Marrakech, Morocco">
-            </figure>
-
-            <div>
-                General Information
-                <div class="menu">
-
-
-                    <a href="." itemprop="url">
-                        <span itemprop="name">Conference Overview</span>
-                    </a>
-
-
-
-                    <a href="officers.html" itemprop="url">
-                        <span itemprop="name">Conference Officers</span>
-                    </a>
-
-
-
-                    <a href="shadow-pc.html" itemprop="url">
-                        <span itemprop="name">Shadow PC</span>
-                    </a>
-
-
-                </div>
-            </div>
-
-            <div>
-                Conference Program
-                <div class="menu">
-
-                </div>
-            </div>
-
-            <div>
-                Call for Contributions
-                <div class="menu">
-
-
-                    <a href="call-for-research-track.html" itemprop="url">
-                        <span itemprop="name">Research Track</span>
-                    </a>
-
-
-                </div>
-            </div>
-
-            <div>
-                Dates &amp; Guidelines
-                <div class="menu">
-
-
-                    <a href="important-dates.html" itemprop="url">
-                        <span itemprop="name">Important Dates</span>
-                    </a>
-
-
-
-                    <hr />
-
-
-
-                    <a href="formatting-guidelines.html" itemprop="url">
-                        <span itemprop="name">Formatting Guidelines</span>
-                    </a>
-
-
-
-                    <a href="submission-guidelines.html" itemprop="url">
-                        <span itemprop="name">Submission Guidelines</span>
-                    </a>
-
-
-                </div>
-            </div>
-
-            <div>
-                Sponsorship
-                <div class="menu">
-
-
-                    <a href="sponsorship.html" itemprop="url">
-                        <span itemprop="name">Opportunities</span>
-                    </a>
-
-
-                </div>
-            </div>
-
-            <div>
-                Participant Information
-                <div class="menu">
-
-                </div>
-            </div>
-
-        </nav>
-        <section class="carousel small" data-images='[{"i":"img/morocco/morocco_desert.webp","t":"Morocco"},{"i":"img/morocco/morocco_arches.webp","t":"Morocco"},{"i":"img/morocco/morocco_kasbah.webp","t":"Morocco"}]'>
-            <span>54<sup>th</sup> International Conference on Very Large Data Bases</span>
-            <span>Marrakech, Morocco &mdash; Aug 28th - Sep 1st, 2028</span>
-        </section>
-    </header>
-
-    <main class="body">
-        <section class="under-construction">
-            <h1>VLDB 2028: Call for Contributions - Research Track</h1>
-            <p>This page is under construction. Information for VLDB 2028 will be available soon.</p>
-        </section>
-
-        <div class="spinner"></div>
-    </main>
-
-    <footer>
-        <div>54<sup>th</sup> International Conference on Very Large Data Bases<br />Marrakech, Morocco &mdash; Aug 28th - Sep 1st, 2028</div>
-    </footer>
+    <meta name="description" content="VLDB 2028 Call for Contributions - Research Track. Learn about PVLDB Volume 21, paper categories, submission guidelines, and topics of interest.">
 
     <link rel="stylesheet" href="https://vldb.org/2027/assets/merged.css">
     <link rel="stylesheet" href="css/vldb2028.css">
-    <script async src="https://vldb.org/2027/assets/merged.js"></script>
+</head>
 
-    <script async src="https://platform.twitter.com/widgets.js"></script>
-    <script>
-        (function () {
-            var last = 0,
-                docBody = document.body,
-                header = document.querySelector('body>header'),
-                nav = header && header.querySelector('nav'),
-                requestAnimationFrame = window.requestAnimationFrame || function (callback, element) {
-                    var now = Date.now(),
-                        next = Math.max(0, 16 - (now - last)),
-                        id = window.setTimeout(function () {
-                            callback(now + next);
-                        }, next);
-                    last = now + next;
-                    return id;
-                },
-                cancelAnimationFrame = window.cancelAnimationFrame || function (id) {
-                    clearTimeout(id);
-                },
-                update = function () {
-                    if (!nav) return;
+<body>
 
-                    var isStatic = docBody.classList.contains('static');
-                    if (header.getBoundingClientRect().bottom > 70) {
-                        if (isStatic) docBody.classList.remove('static');
-                    } else if (!isStatic) docBody.classList.add('static');
-                },
-                lid;
+<header>
+    <div class="small-menu">
+        <a class="hamburger"></a>
+    </div>
 
-            window.addEventListener('scroll', function (e) {
-                if (lid) cancelAnimationFrame(lid);
-                lid = requestAnimationFrame(update);
-            });
+    <div class="small-header">
+        <figure class="logo">
+            <a href=".">
+                <img src="assets/img/logo-vldb2028.png"
+                     alt="VLDB 2028 -- Marrakech, Morocco">
+            </a>
+        </figure>
+    </div>
 
-            update();
-        }());
-    </script>
+    <nav itemscope itemtype="http://schema.org/SiteNavigationElement">
+
+        <figure class="logo">
+            <img src="assets/img/logo-vldb2028.png"
+                 alt="VLDB 2028 -- Marrakech, Morocco">
+        </figure>
+
+        <div>
+            General Information
+            <div class="menu">
+                <a href="." itemprop="url">
+                    <span itemprop="name">Conference Overview</span>
+                </a>
+
+                <a href="officers.html" itemprop="url">
+                    <span itemprop="name">Conference Officers</span>
+                </a>
+
+                <a href="shadow-pc.html" itemprop="url">
+                    <span itemprop="name">Shadow PC</span>
+                </a>
+            </div>
+        </div>
+
+        <div>
+            Conference Program
+            <div class="menu"></div>
+        </div>
+
+        <div>
+            Call for Contributions
+            <div class="menu">
+                <a href="call-for-research-track.html" itemprop="url">
+                    <span itemprop="name">Research Track</span>
+                </a>
+            </div>
+        </div>
+
+        <div>
+            Dates &amp; Guidelines
+            <div class="menu">
+                <a href="important-dates.html" itemprop="url">
+                    <span itemprop="name">Important Dates</span>
+                </a>
+
+                <hr />
+
+                <a href="formatting-guidelines.html" itemprop="url">
+                    <span itemprop="name">Formatting Guidelines</span>
+                </a>
+
+                <a href="submission-guidelines.html" itemprop="url">
+                    <span itemprop="name">Submission Guidelines</span>
+                </a>
+            </div>
+        </div>
+
+        <div>
+            Sponsorship
+            <div class="menu">
+                <a href="sponsorship.html" itemprop="url">
+                    <span itemprop="name">Opportunities</span>
+                </a>
+            </div>
+        </div>
+
+        <div>
+            Participant Information
+            <div class="menu"></div>
+        </div>
+
+    </nav>
+
+    <section class="carousel small"
+        data-images='[
+            {"i":"img/morocco/morocco_desert.webp","t":"Morocco"},
+            {"i":"img/morocco/morocco_arches.webp","t":"Morocco"},
+            {"i":"img/morocco/morocco_kasbah.webp","t":"Morocco"}
+        ]'>
+
+        <span>54<sup>th</sup> International Conference on Very Large Data Bases</span>
+        <span>Marrakech, Morocco &mdash; Aug 28th - Sep 1st, 2028</span>
+
+    </section>
+</header>
+
+
+<main class="body">
+
+    <section class="call-for-papers">
+
+        <h1>VLDB 2028: Call for Contributions - Research Track</h1>
+
+        <h2>PVLDB Volume 21 — Contributions</h2>
+
+        <p><strong>There are several changes to the submission and evaluation process for PVLDB Volume 21:</strong></p>
+
+        <ul>
+            <li>PVLDB will have only 6 instead of 12 submission cycles. See details in the <a href="submission-guidelines.html">Submission Guidelines</a>.</li>
+            <li>There is the possibility that some papers receive only two reviews. See details in the <a href="submission-guidelines.html">Submission Guidelines</a>.</li>
+            <li>The PC-Chairs will be supported by a special team to determine whether a paper is out-of-scope.</li>
+            <li>Updated Topics of Interest (see below).</li>
+        </ul>
+
+
+        <h2>Overview</h2>
+
+        <p>
+            The Proceedings of the VLDB (PVLDB), established in 2008, is a scholarly journal for short and timely research papers pursuing a strict quality assurance process. PVLDB issues are published regularly throughout the year. A paper will appear in PVLDB soon after acceptance, and possibly in advance of the VLDB Conference.
+        </p>
+
+        <p>
+            All papers accepted for Volume 21 by July 1, 2028 will form the Research Track of the VLDB 2028 Conference, together with any rollover papers from Volume 20. Papers accepted to Volume 21 after July 1, 2028 will be rolled over to the VLDB 2029 Conference.
+        </p>
+
+        <p>
+            At least one author of each accepted paper must attend the VLDB 2027 Conference. PVLDB is the only submission channel for research papers to appear in the VLDB 2028 Conference.
+        </p>
+
+        <p>
+            Please see the <a href="https://vldb.org/2028/submission-guidelines.html">Submission Guidelines</a> for paper submission instructions. The submission process for other VLDB 2028 tracks, such as demonstrations or tutorials, is different, and is described in their respective calls for papers.
+        </p>
+
+
+        <h2>Scope of PVLDB</h2>
+
+        <p>
+            PVLDB welcomes original research papers on a broad range of research topics related to all aspects of data management, where systems issues play a significant role, such as data management system technology and information management infrastructures, including their very large scale of experimentation, novel architectures, and demanding applications as well as their underpinning theory.
+        </p>
+
+        <p>
+            The scope of a submission for PVLDB is also <strong>described by the subject areas given below</strong>. Moreover, the scope of PVLDB is <strong>restricted to scientific areas that are covered by the combined expertise of the journal's editorial board</strong>.
+        </p>
+
+
+        <h3>Four Paper Categories</h3>
+
+        <p>
+            There are four equally important categories of papers in the research track:
+        </p>
+
+        <ul>
+            <li>Regular Research Papers</li>
+            <li>Experiment, Analysis &amp; Benchmark Papers (EA&amp;B)</li>
+            <li>Scalable Data Science Papers (SDS)</li>
+            <li>Vision Papers</li>
+        </ul>
+
+        <p>
+            See <a href="https://vldb.org/2028/submission-guidelines.html">Submission Guidelines</a> for page limits for these categories.
+        </p>
+
+
+        <h3>Regular Research Papers</h3>
+
+        <p>
+            PVLDB invites regular research papers of original work with different flavors, which are reviewed with different expectations on novelty and coverage of the experimental evaluation:
+        </p>
+
+        <ul>
+            <li>
+                <strong>Foundations and Algorithms Papers:</strong>
+                The primary contribution of foundations and algorithms papers lies in their formal underpinnings or novel algorithms expressed through theoretical formalism and/or precise pseudocode. In contrast to pure theory venues, authors of such papers are still encouraged to include a prototype implementation and experimental evaluation even though the core contribution is conceptual and algorithmic in nature.
+            </li>
+
+            <li>
+                <strong>Systems Papers:</strong>
+                The primary contribution of systems papers lies in the development of novel and practical approaches. These papers typically have no theoretical formalism or proofs, but include a principled system design, a solid prototype implementation, and empirical evaluation of a working end-to-end system. The novelty of these papers often lies in the design, innovative system architecture, new abstractions, or interesting and effective combination of existing techniques.
+            </li>
+        </ul>
+
+
+        <h3>Experiment, Analysis &amp; Benchmark (EA&amp;B) Papers</h3>
+
+        <p>
+            EA&amp;B papers focus on the extensive evaluation of algorithms, data structures, and systems that are of wide interest. The scientific contribution of an EA&amp;B paper lies in providing: (i) fundamentally new insights into the strengths and weaknesses of existing methods, (ii) new ways to evaluate existing methods and systems, or (iii) characterization of workloads in real-world deployments. We solicit EA&amp;B papers of the following flavors:
+        </p>
+
+        <ul>
+            <li>
+                <strong>Experimental Survey Papers:</strong>
+                Experimental surveys compare multiple existing solutions (including open-source solutions) to a problem and, through extensive experiments, provide a new comprehensive perspective on their strengths and weaknesses. They often also contain a unifying framework/infrastructure that allows for appropriate comparison. The core contribution of such experimental surveys lies in the gathered insights as well as reusable artifacts which allows for reproducibility.
+            </li>
+
+            <li>
+                <strong>Workload Characterization Papers:</strong>
+                Since workload characteristics largely influence the design and implementation of new algorithms and systems, such workload characterization papers describe new benchmarks, real-world workload characteristics and phenomena, the working of existing methods and systems under such workloads, or other empirical studies. The core contribution of such papers are often insights into workloads and reusable artifacts such as benchmark suites or traces.
+            </li>
+        </ul>
+
+
+        <h3>Scalable Data Science (SDS) Papers</h3>
+
+        <p>
+            SDS papers bridge the gap between the Regular Research papers and the Industrial Track papers, especially for the fast evolving area of data science, data engineering, and applied machine learning. We solicit papers describing the design, implementation, or deployment of systems in the real world, with a special focus on different dimensions of scalability, such as data size, number of sources and models, number of concurrent users and requests, or degree of parallelism. We solicit SDS papers of the following flavors:
+        </p>
+
+        <ul>
+            <li>
+                <strong>Papers about Deployed Solutions</strong>
+                describe the implementation of a system that solves a substantial real-world problem and is (or was) in use for an extended period of time in industry, science, medicine, education, government, non-profit organizations, or as open source. The paper should present the problem, its significance to the application domain, the design choices for the solution, the implementation challenges, and the lessons learned from successes and failures, including post-launch performance analysis.
+            </li>
+
+            <li>
+                <strong>Papers about Enabling Infrastructure</strong>
+                for deployment of applied machine learning also fall into the SDS category. An example may be an open-source, general-purpose entity linkage tool that takes data from a large number of data sources and links records that refer to the same real-world entity. Another example is a low-latency system for monitoring online model predictions on streaming data at scale to detect concept drift and recommend how to react.
+            </li>
+        </ul>
+
+
+        <h3>Vision Papers</h3>
+
+        <p>
+            Vision papers describe novel system architectures, directions, or systems that show great promise for high impact in the future. To this end, vision papers go beyond the typical scope of a research paper, and describe a convincing motivation and new ideas for principled technology. Such vision papers are evaluated based on the novelty of the ideas and preliminary results instead of a full prototype and experimental evaluation.
+        </p>
+
+
+        <h2>Topics of Interest</h2>
+
+        <p>
+            PVLDB welcomes original research papers on a broad range of topics related to all aspects of data management. Overall, the list is intended to serve primarily as indicator of the kinds of data-centric subjects that are of interest to PVLDB – they do not represent an exhaustive list.
+        </p>
+
+
+        <h3>Type of Data Management Systems</h3>
+
+        <ul>
+            <li>Cloud, distributed, decentralized and parallel data management</li>
+            <li>Data warehousing, OLAP, Analytics, data mining for various datatypes</li>
+            <li>Embedded databases, Data Management for IoT and Sensor networks</li>
+            <li>Key-value databases</li>
+            <li>Vector Database Systems</li>
+            <li>Graph Database Management Systems (property/RDF)</li>
+            <li>Graph Database Analytics</li>
+            <li>Knowledge graphs and management</li>
+            <li>Web data management and Semantic Web</li>
+            <li>Data Streaming Systems</li>
+            <li>Spatial and temporal data management</li>
+            <li>Time Series Data Management</li>
+            <li>Uncertain, probabilistic and approximate databases</li>
+            <li>Image and Multimedia databases</li>
+            <li>Blockchain data management</li>
+            <li>Embedded and mobile databases</li>
+            <li>Quantum data management</li>
+            <li>Text and semi-structured databases</li>
+            <li>Data management for specific application domains</li>
+            <li>Other</li>
+        </ul>
+
+
+        <h3>DBMS Internals and Implementation</h3>
+
+        <ul>
+            <li>Monitoring, testing, benchmarking and tuning database systems</li>
+            <li>Query processing and optimization</li>
+            <li>Storage, indexing, and physical database design</li>
+            <li>Transaction processing</li>
+            <li>Database execution on emerging hardware</li>
+            <li>Database Resource Management</li>
+            <li>Energy-efficient and sustainable data management</li>
+        </ul>
+
+
+        <h3>Data Models, Governance and Quality</h3>
+
+        <ul>
+            <li>Data models and semantics</li>
+            <li>Data integration, information extraction</li>
+            <li>Schema management</li>
+            <li>Metadata management</li>
+            <li>Data Quality and Cleaning</li>
+            <li>Data security, privacy, and access control</li>
+            <li>Data provenance and workflows</li>
+            <li>Responsible data management / fairness</li>
+            <li>Data lakes and data governance</li>
+            <li>Data discovery and search</li>
+            <li>Declarative languages and optimization</li>
+        </ul>
+
+
+        <h3>Human-Centric Data Management</h3>
+
+        <ul>
+            <li>Crowdsourced and collaborative data management</li>
+            <li>Data exploration, visualization, query languages</li>
+            <li>User-centric and human-in-the-loop data management</li>
+        </ul>
+
+
+        <h3>Data Management for ML/AI</h3>
+
+        <ul>
+            <li>Data management and metadata for machine learning pipelines for ML</li>
+            <li>New data system infrastructure and tools for applied ML</li>
+            <li>Data access and execution in ML systems</li>
+        </ul>
+
+
+        <h3>ML/AI for Data Management</h3>
+
+        <ul>
+            <li>Learned algorithms for sorting, compressing, encoding data</li>
+            <li>Learned index structures, storage layout</li>
+            <li>Learned DBMS configuration, self-tuning and instance-optimized database systems</li>
+            <li>Learned query processing and optimization</li>
+            <li>Natural Language Queries</li>
+        </ul>
+
+    </section>
+
+</main>
+
+
+<footer>
+    <div>
+        54<sup>th</sup> International Conference on Very Large Data Bases
+        <br>
+        Marrakech, Morocco &mdash; Aug 28th - Sep 1st, 2028
+    </div>
+</footer>
+
+
+<script async src="https://vldb.org/2027/assets/merged.js"></script>
+<script async src="https://platform.twitter.com/widgets.js"></script>
+
+<script>
+    (function () {
+        var last = 0,
+            docBody = document.body,
+            header = document.querySelector('body>header'),
+            nav = header && header.querySelector('nav'),
+            requestAnimationFrame = window.requestAnimationFrame || function (callback) {
+                var now = Date.now(),
+                    next = Math.max(0, 16 - (now - last));
+
+                var id = window.setTimeout(function () {
+                    callback(now + next);
+                }, next);
+
+                last = now + next;
+                return id;
+            },
+            cancelAnimationFrame = window.cancelAnimationFrame || function (id) {
+                clearTimeout(id);
+            },
+            update = function () {
+                if (!nav) return;
+
+                var isStatic = docBody.classList.contains('static');
+
+                if (header.getBoundingClientRect().bottom > 70) {
+                    if (isStatic) docBody.classList.remove('static');
+                } else if (!isStatic) {
+                    docBody.classList.add('static');
+                }
+            },
+            lid;
+
+        window.addEventListener('scroll', function () {
+            if (lid) cancelAnimationFrame(lid);
+            lid = requestAnimationFrame(update);
+        });
+
+        update();
+    }());
+</script>
+
 </body>
-
 </html>
