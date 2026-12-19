@@ -1,8 +1,9 @@
 /* VLDB 2028 - reglages propres a l'edition 2028 (charge en plus de merged.css) */
 
 /* ---- Logo dans la barre de menu ----
-   Le logo reste dans la barre, toujours le meme, et suit simplement la hauteur de la barre.
-   Les trois hauteurs ci-dessous correspondent aux trois hauteurs de la barre (120, 70 et 50 px). */
+   Logo horizontal "VLDB 2028 Marrakech". Il reste dans la barre et suit sa hauteur :
+   au plus 114 px (barre de 120 px), 64 px (barre de 70 px, page defilee) ou 46 px (barre de 50 px).
+   max-width l'empeche de passer sous le menu quand la fenetre est etroite. */
 
 body header>nav>.logo img:first-child,
 body header>nav>.logo img:last-child {
@@ -10,17 +11,17 @@ body header>nav>.logo img:last-child {
     left: 11px;
     top: 50%;
     transform: translateY(-50%);
-    height: 114px;              /* barre de 120 px : haut de page, grand ecran */
     width: auto;
+    height: auto;
     min-width: 0;
-    max-width: none;
-    max-height: none;
-    transition: opacity .3s, height .3s;
+    max-width: calc(100% - 22px);
+    max-height: 114px;          /* barre de 120 px : haut de page, grand ecran */
+    transition: opacity .3s, max-height .3s;
 }
 
 body.static header>nav>.logo img:first-child,
 body.static header>nav>.logo img:last-child {
-    height: 64px;               /* barre de 70 px : page defilee */
+    max-height: 64px;           /* barre de 70 px : page defilee */
 }
 
 @media screen and (max-width: 1320px) {
@@ -28,7 +29,7 @@ body.static header>nav>.logo img:last-child {
     body header>nav>.logo img:last-child,
     body.static header>nav>.logo img:first-child,
     body.static header>nav>.logo img:last-child {
-        height: 46px;           /* barre de 50 px : ecrans plus etroits */
+        max-height: 46px;       /* barre de 50 px : ecrans plus etroits */
     }
 }
 
